@@ -1,0 +1,18 @@
+{
+  "name": "codemaster-cloud-outreach",
+  "version": "1.0.0",
+  "private": true,
+  "description": "24/7 Cloud Client Outreach Server (WhatsApp Baileys + Unrestricted Iraqi AI + Lead Radar + Supabase Persistence)",
+  "main": "server.js",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.16",
+    "pino": "^9.6.0",
+    "qrcode": "^1.5.4"
+  }
+}
